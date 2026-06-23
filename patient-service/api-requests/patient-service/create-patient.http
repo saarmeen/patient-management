@@ -4,10 +4,12 @@ Content-Type: application/json
 
 
 {
-  "name": "John Doe with billing account",
-  "email": "test_billing_account@example.com",
+  "name": "John Doe Kafka Test",
+  "email": "kafka_tes1t@example.com",
   "address": "Krishna Appartment",
   "dateOfBirth": "2004-04-12",
   "registeredDate": "2026-05-26"
 }
+
+
 ###
